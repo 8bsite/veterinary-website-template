@@ -1,6 +1,6 @@
 # Free HTML veterinary website template with scroll animations and no libraries
 
-Veterinary website template: a free one-page site for a vet clinic or animal hospital, with a four-step visit guide, services, vets, recent patients, a price list and a visit request form. The look is cream with coral arches and flat shapes. Its scroll motion runs on CSS with no JavaScript libraries, in one file of about 30 KB gzipped with an AGENTS.md, so Claude Code, Cursor or Codex can adapt it to your practice.
+Veterinary website template: a single free page for a vet clinic or animal hospital, with a visit guide, services, vets, a price list and a request form. Among free veterinary website templates it suits a neighbourhood practice that posts prices and treats more than dogs and cats. Cream and coral arches, scroll motion written in CSS, and a file of roughly 30 KB gzipped, plus an AGENTS.md that Claude Code, Cursor or Codex can follow.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) ![one HTML file: no build](https://img.shields.io/badge/one%20HTML%20file-no%20build-orange) ![dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen)
 
@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Turn it into the site for <my practice: clinic name, town and address, the animals we see, vets and nurses with roles, services with prices, opening hours, night and Sunday emergency cover, insurance and payment terms, how clients book>. Motion is CSS scroll-driven animation plus the inline motion kit: keep the gate script, the section ids, the data-8b attributes, the classes AGENTS.md lists and the opening in one section; add no animation library and no fifth small shape. Ask me for every missing fact. Never invent prices, hours, addresses, licences, reviews, vet names or contacts.
 ```
 
-If you vibe code this veterinary website template for Claude Code, Cursor or Codex, tell the agent to begin with facts only the clinic has: name, town and address, each vet and role, the price of every service, hours, night and Sunday cover, insurance and payment terms. It should ask for each one and never make up a price, a licence or a review. The demo contradicts itself on staff, with four vets in the species text and three in the team intro, so make them agree. Leave the section ids, the data-8b attributes and the classes AGENTS.md lists alone. The opening's CSS gives a fling path to four named shapes besides the arch, so do not add a fifth.
+When this veterinary website template is vibe coded in Claude Code, Cursor or Codex, ask the agent to start from the facts only the clinic knows: name, town and address, each vet and role, the price of every service, hours, night and Sunday cover, insurance and payment terms. It must ask, never invent a price, licence or review. The demo contradicts itself on staff, with four vets in the species text and three in the team intro, so make them agree. Leave the section ids alone, and keep every data-8b attribute plus the class names AGENTS.md lists. The opening's CSS gives a fling path to four named shapes besides the arch, so do not add a fifth.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=veterinary-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -36,7 +36,7 @@ No agent? Click **[Use this template](https://github.com/new?template_name=veter
 - **Navigation**: top bar: arch logo and wordmark, section links, Book a visit button; phone menu overlay.
 - **Calm, thorough, kind. Vet care for every animal.**: first screen: headline, two buttons, wide photo and floating shapes; second screen: four numbered steps of a visit on a coral arch. Smooth wheel scrolling throughout; seven section headings rise line by line. On scroll, the small coral arch near the headline grows into the doorway behind the visit steps as the other shapes fly outward and the photo shrinks into a rounded frame.
 - **Two doors. Cats never wait with dogs.**: two arch-cut photos either side of the copy (demo: separate cat and dog sides of the clinic). Tied to scroll, the cat and dog photos slide out from the centre to either side as their narrow arch masks widen.
-- **Small, scaly, feathered or furry.**: four overlapping colour panels, one per group (demo: animals the clinic treats). The four colour panels start stacked and tilted in the middle and are dealt out into an overlapping row as you scroll; small shapes drift past.
+- **Small, scaly, feathered or furry.**: four overlapping colour panels, one per group (demo: animals the clinic treats). The four colour panels begin stacked and tilted at the centre, then spread into an overlapping row as you scroll; small shapes drift past.
 - **What we do here.**: list of six services, each row with a photo, text and a short note. Tied to scroll, each row's photo opens from a small pill to a full frame near the middle of the screen and folds back as the row leaves, while its rule grows and takes the row's colour.
 - **Who you’ll meet in the room.**: four people with portraits, role and one line (demo: vets and head nurse). As the team scrolls into view, each portrait opens from a circle, arch, square or diamond into its full frame.
 - **This month at Burrow.**: pinned horizontal row of seven cards (demo: patients of the month, name, breed, age, why they came). The section holds in place while seven patient cards slide sideways; cards away from the centre drop and tilt, so the row curves like a wheel.
@@ -65,7 +65,7 @@ No agent? Click **[Use this template](https://github.com/new?template_name=veter
 ## Questions
 
 **Where do visit requests go when someone submits the form?**  
-Nowhere, as shipped. The form asks for a name and phone, both required, plus the animal's name, a species and what is going on. The script checks the required fields, shows a thank-you line and clears the form, but nothing leaves the page. Connect Formspree or Netlify Forms, using the steps in AGENTS.md, or remove the form and keep the email link.
+Nowhere, as downloaded.Owners fill in a name and phone, both required, then the pet's name, its species and the reason for the visit. A small script validates the required boxes, prints a thank-you line and empties the fields, yet the data stays in the browser. Connect it to Formspree or Netlify Forms through the AGENTS.md steps, or drop the form and keep the email link.
 
 **What do great vet websites have in common?**  
 Clear services, visible prices, named vets, the species treated, opening hours and an easy way to ask for a visit. This template has a section for services, prices, vets and species, puts the hours beside the request form, and adds the clinic's story and a six-question FAQ.
@@ -75,7 +75,7 @@ Yes, both. The species section has four colour panels, and the form's species me
 
 ## Is it the right base?
 
-This vet template suits a clinic with a team, services and published prices that wants a warm, playful page. This is the light build: the same look and scroll behaviour, with no animation library and no script from a CDN. Measured here, it downloads about 30 KB of code gzipped in one file, where the GSAP version needs about 77 KB and four extra requests. For overnight stays, the [cat boarding](https://8b.com/templates/sill/) template starts from rooms and nightly prices. The weak spot is booking: there is no appointment calendar or online payment, only a request form that sends nothing until you connect a service.
+This vet template suits a clinic with a team, services and published prices that wants a warm, playful page. This version is the lighter one: its look and scroll behaviour match the GSAP edition, minus the animation library and any script from a CDN. Visitors download about 30 KB of code gzipped, all in one file, while the GSAP edition asks for about 77 KB plus four additional requests. For overnight stays, the [cat boarding](https://8b.com/templates/sill/) template starts from rooms and nightly prices. Booking is the weak point: the page has no appointment calendar and no online payment, just a request form that stays silent until you hook up a service.
 
 ## Before you publish
 
@@ -84,9 +84,9 @@ This vet template suits a clinic with a team, services and published prices that
 
 ## Tech
 
-No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 120 KB, no build step. Chrome and Edge 108+, Safari 15.4+, Firefox 101+ (it uses cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout, while any load-in or looping animation still plays; with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
+No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 124 KB, no build step. Chrome and Edge 108+, Safari 16+, Firefox 110+ (it uses container query units, cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
 
-A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, SplitText, Lenis 1.3.27 from jsDelivr, 106 KB; its scroll motion also plays in Firefox. Use one of the two files.
+A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, SplitText, Lenis 1.3.27 from jsDelivr, 104 KB; its scroll motion also plays in Firefox. Use one of the two files.
 
 ## License
 

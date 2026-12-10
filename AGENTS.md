@@ -14,16 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:navigation`: `.nav__sheet` `.nav__toggle` `.nav__close`
-  - `section-script:opening`: `.op-first`
-  - `section-script:contact`: `.ct-form` `.ct-status`
-  - `scene-script:opening-door`: `.op-shape--arch` `.op-door` `.op-second`
-  - `scene-script:doors-open`: `.dr-grid` `.dr-door`
-  - `scene-script:species-deal`: `.sp-row`
-  - `scene-script:patients-track`: `.pt-track` `.pt-card`
-  - `scene-script:contact-arch`: `.ct-panel`
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - The coloured shapes, the arch logo mark and the coral doorway are CSS (border-radius and clip-path), not images: recolour them through the --color-* variables.
 - The second screen of the opening (the four steps on the coral arch) belongs to the same section as the first screen; the arch animation measures both, so keep them together.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #f7efe2 (cream page background), `--color-2` #1f0b08 (dark brown text and prices band), `--color-3` #ebe2d3 (darker cream panels and cards), `--color-4` #6a5c53 (grey-brown secondary text such as roles, captions and footer lines), `--color-5` #f26b45 (coral buttons, arches and contact panel), `--color-6` #63a4bc (blue dogs panel and shapes), `--color-7` #dcb155 (mustard round cats panel), `--color-8` #96503f (rust small mammals panel), `--color-9` #3dac91 (green birds and reptiles panel), `--color-10` #e2a8d3 (pink accent shapes), `--color-11` #8e8565 (khaki circle accents beside the first headline and the species panels); body text needs 4.5:1 contrast.
@@ -34,7 +25,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 - `data-8b-placeholder` (og-image, favicon, phone, email, map, form, social): real value in, attribute out; no value, remove the row (no image: drop `og:image`, set `twitter:card` to `summary`).
 - Book a visit buttons (nav, phone menu, hero, footer): now #contact; owner's target: your online booking page, or keep them on the contact form.
 - Privacy link in the footer: now #contact; owner's target: your privacy policy page.
-- The form in `#contact` (fields `name`, `phone`, `pet`, `species`, `reason`) sends nothing; `section-script:contact` handles its submit in the page (read it before you connect a service). Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it and the script.
+- The form in `#contact` (fields `name`, `phone`, `pet`, `species`, `reason`) sends nothing. Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it.
 - The name Burrow (any letter case); the favicon letter and colours in `<link rel="icon">`.
 - Photos (26, Unsplash: opening 1, clinic-sides 2, species 4, services 6, team 4, patients 7, story 1, contact 1): `src`, no `srcset`/`sizes`, `width`/`height` to the ratio, `alt`, CREDITS.md.
 - `<title>`, meta description, og tags.
