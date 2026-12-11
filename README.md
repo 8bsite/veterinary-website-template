@@ -68,7 +68,7 @@ No agent? Click **[Use this template](https://github.com/new?template_name=veter
 Nowhere, as downloaded.Owners fill in a name and phone, both required, then the pet's name, its species and the reason for the visit. A small script validates the required boxes, prints a thank-you line and empties the fields, yet the data stays in the browser. Connect it to Formspree or Netlify Forms through the AGENTS.md steps, or drop the form and keep the email link.
 
 **What do great vet websites have in common?**  
-Clear services, visible prices, named vets, the species treated, opening hours and an easy way to ask for a visit. This template has a section for services, prices, vets and species, puts the hours beside the request form, and adds the clinic's story and a six-question FAQ.
+Clear services, visible prices, named vets, the species treated, opening hours and an easy way to ask for a visit. This template has a section for services, prices, vets and species, puts the hours beside the request form, and adds the clinic's story and a six-question FAQ. A vet practice on React can deploy the nextjs folder, a [Next.js website design for a vet clinic](https://8b.com/templates/nextjs/), to Vercel or any static host.
 
 **Can I use it for an exotic-pet practice, or a clinic that sees only cats and dogs?**  
 Yes, both. The species section has four colour panels, and the form's species menu has five options: rewrite them to match the animals you treat. The section on separate cat and dog sides describes two entrances in the demo, so if your building has one, rewrite its copy and photos or delete the section as AGENTS.md describes.
@@ -81,6 +81,15 @@ This vet template suits a clinic with a team, services and published prices that
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, phone, email, map, form, social) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/veterinary-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 
