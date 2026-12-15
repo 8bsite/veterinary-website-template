@@ -14,7 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference) and (scripting: enabled)` and `@supports (animation-timeline: view()) and (order: sibling-index())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - The coloured shapes, the arch logo mark and the coral doorway are CSS (border-radius and clip-path), not images: recolour them through the --color-* variables.
 - The second screen of the opening (the four steps on the coral arch) belongs to the same section as the first screen; the arch animation measures both, so keep them together.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #f7efe2 (cream page background), `--color-2` #1f0b08 (dark brown text and prices band), `--color-3` #ebe2d3 (darker cream panels and cards), `--color-4` #6a5c53 (grey-brown secondary text such as roles, captions and footer lines), `--color-5` #f26b45 (coral buttons, arches and contact panel), `--color-6` #63a4bc (blue dogs panel and shapes), `--color-7` #dcb155 (mustard round cats panel), `--color-8` #96503f (rust small mammals panel), `--color-9` #3dac91 (green birds and reptiles panel), `--color-10` #e2a8d3 (pink accent shapes), `--color-11` #8e8565 (khaki circle accents beside the first headline and the species panels); body text needs 4.5:1 contrast.
@@ -51,10 +51,10 @@ All demo text, never to be invented:
 ## Known limits
 - On phones the growing arch is stretched more in height than in width, so mid-scroll it reads as a tall coral door; it lands exactly on the second screen's arch.
 - The service photos fold back into their small pill as a row leaves the top of the screen.
-- Without scroll-driven animation support (Firefox today), with reduced motion on or without JavaScript, the page shows its finished layout: the small arch stays beside the headline and the visit steps stand on their own coral arch, the clinic photos and the species panels sit in place, every service photo is open and the patient cards are a horizontal scroller with snap points.
+- Without scroll-driven animation support (older browsers), with reduced motion on or without JavaScript, the page shows its finished layout: the small arch stays beside the headline and the visit steps stand on their own coral arch, the clinic photos and the species panels sit in place, every service photo is open and the patient cards are a horizontal scroller with snap points.
 - The four visit steps and the four species panels are timed for four items each: with more or fewer, retune their animation ranges in scene:opening-door and scene:species-deal.
 - The building photo in story shows a shop sign and street signs of the real place it was taken; replace it with a photo of your own building.
 - Without JavaScript the phone menu button cannot open the link sheet; the links stay reachable in the footer.
 
 ## Check
-375 and 1440 px, reduced motion on, a browser without scroll-driven animations (Firefox: the finished static layout), console clean; `data-8b-placeholder` and Burrow left only in class names.
+375 and 1440 px, reduced motion on, a browser older than Chrome 138, Safari 26.2 or Firefox 159 (the finished static layout), console clean; `data-8b-placeholder` and Burrow left only in class names.
