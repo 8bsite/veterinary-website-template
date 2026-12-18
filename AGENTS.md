@@ -19,7 +19,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 - The second screen of the opening (the four steps on the coral arch) belongs to the same section as the first screen; the arch animation measures both, so keep them together.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #f7efe2 (cream page background), `--color-2` #1f0b08 (dark brown text and prices band), `--color-3` #ebe2d3 (darker cream panels and cards), `--color-4` #6a5c53 (grey-brown secondary text such as roles, captions and footer lines), `--color-5` #f26b45 (coral buttons, arches and contact panel), `--color-6` #63a4bc (blue dogs panel and shapes), `--color-7` #dcb155 (mustard round cats panel), `--color-8` #96503f (rust small mammals panel), `--color-9` #3dac91 (green birds and reptiles panel), `--color-10` #e2a8d3 (pink accent shapes), `--color-11` #8e8565 (khaki circle accents beside the first headline and the species panels); body text needs 4.5:1 contrast.
 - With reduced motion the page must read in full.
-- Keep the header comment and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
+- Keep the header comment (its copyright notice is the one condition of the MIT license) and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
 
 ## Replace
 - `data-8b-placeholder` (og-image, favicon, phone, email, map, form, social): real value in, attribute out; no value, remove the row (no image: drop `og:image`, set `twitter:card` to `summary`).
